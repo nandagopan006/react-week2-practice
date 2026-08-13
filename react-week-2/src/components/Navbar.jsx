@@ -1,4 +1,5 @@
 
+import { Link,NavLink } from "react-router-dom";
 
 function Navbar(){
 
@@ -9,10 +10,27 @@ function Navbar(){
             <h2>REACT Week 2</h2>
 
              <div>
+                <NavLink to="/" style={({isActive}) => ({
 
-                <a href="/">Home</a>
-                <a href="/about">About</a>
-                <a href="/contact">Contact</a>
+                    fontWeight:isActive ? "bold" : "normal"
+
+                })}>Home</NavLink>
+               
+               <NavLink to="/About" style={({isActive}) => ({
+                fontWeight:isActive? "bold" : "normal"
+               })} >
+
+               About
+                
+               </NavLink>
+               
+                <NavLink to="/contact" style={({isActive}) => ({
+                fontWeight:isActive? "bold" : "normal"
+               })} >Contact </NavLink>
+
+                   <NavLink to="/product" style={({isActive}) => ({
+                fontWeight:isActive? "bold" : "normal"
+               })} > Product </NavLink>
             
         </div>
 
