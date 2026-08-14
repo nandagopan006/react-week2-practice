@@ -11,6 +11,12 @@ import HistoryButtons from "./components/HistoryButtons"
 import ProductForm from "./pages/ProductForm"
 import ProductDetail from "./pages/ProductDetail"
 import ProductList from "./pages/ProductList"
+import DashboardLayout from "./pages/DashboardLayout"
+import Overview from "./pages/Overview"
+import Profile from "./pages/Profile"
+import Settings from "./pages/Settings"
+import Orders from "./pages/Orders"
+
 
 
 function App(){
@@ -35,10 +41,17 @@ function App(){
       <Route path="/product" element={<Product />} /> 
       <Route path="*" element={<NotFound />} />
       <Route path="/login" element={<Login />}/>
-      <Route path="/dashboard" element={<Dashboard />} />
+      <Route path="/welcome" element={<Dashboard />} />
       <Route path="/product-detial" element={<ProductForm />} />
       <Route path="/products/:id" element={<ProductDetail />} />
       <Route path="/products" element={<ProductList />} />
+
+      <Route path="/dashboard" element={<DashboardLayout />} >
+        <Route index element={<Overview />} />
+        <Route path="profile" element={<Profile />} />
+        <Route path="settings" element={<Settings />} />
+        <Route path="orders" element={<Orders />} />
+      </Route>
 
      </Routes>  
     </main>

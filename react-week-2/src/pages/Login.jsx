@@ -8,7 +8,7 @@ const navigate=useNavigate()
 
 function handleLogin(){ 
 
-    navigate("/dashboard");
+    navigate("/welcome");
 }
 
 return (
