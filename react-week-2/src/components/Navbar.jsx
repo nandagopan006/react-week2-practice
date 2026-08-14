@@ -31,7 +31,11 @@ function Navbar(){
                    <NavLink to="/product" style={({isActive}) => ({
                 fontWeight:isActive? "bold" : "normal"
                })} > Product </NavLink>
-            
+
+                <NavLink to="/dashboard" style={({isActive}) => ({
+                fontWeight:isActive? "bold" : "normal"
+               })} > Dashboard </NavLink>
+
         </div>
 
         </nav>
